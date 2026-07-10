@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Browser Storage Explorer</title>
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <div class="container">
+    <!-- Header -->
+    <header class="header">
+      <div class="header-content">
+        <h1 class="header-title">Storage Explorer</h1>
+        <p class="header-domain" id="currentDomain"></p>
+      </div>
+    </header>
+
+    <!-- Search Bar -->
+    <div class="search-container">
+      <input
+        type="text"
+        id="searchInput"
+        class="search-input"
+        placeholder="Search keys and values..."
+        aria-label="Search storage entries"
+      >
+      <span class="search-icon">🔍</span>
+    </div>
+
+    <!-- Main Content -->
+    <main class="main-content" id="mainContent">
+      <div class="loading">Loading storage data...</div>
+    </main>
+
+    <!-- Error State -->
+    <div class="error-state hidden" id="errorState" role="alert"></div>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <p class="footer-text" id="storageStats"></p>
+    </footer>
+  </div>
+
+  <script type="module" src="js/popup.js"></script>
+</body>
+</html>
